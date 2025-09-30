@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>去哪儿</title>
+  <link rel="stylesheet" href="../../public/base.css">
+  <link rel="stylesheet" href="font1/iconfont.css">
+  <style>
+
+    .nav {
+        width: 1680px;
+        height: 100px;
+        background-color: #FFffff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-left: 70px;
+        position: fixed;
+        z-index: 1;
+    }
+    .navlist{
+      width: 1100px;
+      height: 70px;
+      /*background-color: red;*/
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+    }
+    .tu1{
+      position: relative;
+      top: 100px;
+    }
+    .litu1{
+      position: absolute;
+      top: 280px;
+      left: 240px;
+    }
+    .tu2{
+      height: 600px;
+      width: 1680px;
+      position: relative;
+      top: 95px;
+      /*background-color: #003780;*/
+      background-color: #f5f5f5;
+    }
+    .li1tu2{
+      height: 200px;
+      /*background-color: rgba(128, 0, 0, 0.98);*/
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 30px;
+      font-weight: bold;
+    }
+    .li1tu2 span{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .li2tu2{
+      height: 350px;
+      /*background-color: rgb(107, 255, 137);*/
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 250px;
+    }
+    .li2tu2 img:hover{
+      cursor: pointer;
+    }
+    .landian{
+      height: 6px;
+      width: 30px;
+      border-radius: 20px;
+      background-color: #00ffff;
+      position: relative;
+      top: 80px;
+    }
+    .landian1{
+      height: 6px;
+      width: 30px;
+      border-radius: 20px;
+      background-color: #00ffff;
+      position: relative;
+    }
+    .tu3{
+      height: 900px;
+      background-color: #f5f5f5;
+    }
+    .bigbox{
+      height: 600px;
+      width: 1200px;
+      /*background-color: red;*/
+      position: relative;
+      top: 95px;
+      margin: 0 240px;
+    }
+    .bigbox ul:nth-child(1) {
+      height: 140px;
+      /*background-color: #4e6ef2;*/
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .bigbox ul:nth-child(2) {
+      height: 140px;
+      /*background-color: #fff86b;*/
+      display: flex;
+      flex-direction: column;
+      justify-content: space-evenly;
+      align-items: center;
+    }
+    .bigbox ul:nth-child(3) {
+      height: 160px;
+      padding: 0 220px;
+      /*background-color: #6bff89;*/
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+    }
+    .bigbox ul:nth-child(3) li {
+     display: flex;
+      flex-direction: column;
+    }
+    .bigbox ul:nth-child(4) {
+      height: 140px;
+      /*background-color: #ff00d5;*/
+      display: flex;
+      justify-content:center;
+      align-items: center;
+    }
+    .bigbox ul:nth-child(4) li {
+      height: 70px;
+      width: 280px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+     background-color: #f5f5f5;
+      border: 1px solid black;
+      border-radius: 120px;
+      font-size: 25px;
+      font-weight: bold;
+    }
+    .bigbox ul:nth-child(4) li:hover{
+      border: 1px solid #00ffff;
+      color: #00ffff;
+      cursor: pointer;
+    }
+    .navlist li {
+      position: relative;
+      cursor: pointer;  /* 添加指针样式 */
+    }
+    .navlist li span.underline {
+      display: none;
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background-color: #00ffff;
+    }
+    .navlist li:hover{
+      color: #00ffff;
+      cursor: pointer;
+    }
+
+  </style>
+
+
+</head>
+<body>
+
+  <div class="nav">
+        <div class="logo">
+          <img src="图2/logo.jpg" height="45" width="195"/>
+        </div>
+    <ul class="navlist">
+
+    </ul>
+  </div>
+  <div class="tu1"><img src="图2/indexBg.jpg" height="700" width="1680"/>
+    <span class="litu1"><img src="图2/ma.png" height="444" width="444"/></span>
+  </div>
+  <div class="tu2">
+    <ul class="li1tu2">
+      <li class="landian"></li>
+      <span>
+      <li>我们依然提供以下业务的</li>
+      <li>网页版在线服务</li>
+        </span>
+    </ul>
+    <ul class="li2tu2">
+      <img src="图2/listImg01.jpg" height="256" width="384"/>
+      <img src="图2/listImg02.jpg" height="256" width="384"/>
+      <img src="图2/listImg03.jpg" height="256" width="384"/>
+    </ul>
+  </div>
+  <div class="tu3">
+    <div class="bigbox">
+    <ul>
+      <li class="landian1"></li>
+      <li style="font-size: 30px;font-weight: bold; ">我们与全球伙伴了成了</li>
+      <li style="font-size: 30px;font-weight: bold; ">深度合作</li>
+    </ul>
+    <ul>
+      <li style="color: gray;font-size: 20px" >"去哪儿"可实时搜索全球范围内超过100家航空公司，300万家酒店、</li>
+      <li style="color:gray;font-size: 20px">100万余条度假路线、近万个旅游景点</li>
+    </ul>
+    <ul id="zui">
+      <li><a style="font-size: 40px;color: #4e6ef2;font-style: italic;font-weight:bold;" >100家</a><a style="font-size: 18px">航空公司</a></li> <span style="font-size: 28px;color: #9e9e9e;">/</span>
+      <li><a style="font-size: 40px;color: #4e6ef2;font-style: italic;font-weight:bold; " >3,200,000家</a><a style="font-size: 18px">内外酒店</a></li><span style="font-size: 28px;color: #9e9e9e;">/</span>
+      <li><a style="font-size: 40px;color: #4e6ef2;font-style: italic;font-weight:bold;" >1,000,000条</a><a style="font-size: 18px">度假路线</a></li>
+    </ul>
+    <ul>
+      <li>业务合作 <span style="margin-left: 20px" class="iconfont icon-htmal5icon36"></span> </li>
+    </ul>
+    </div>
+  </div>
+  <script>
+    let userArr = ['首页','关于去哪','机作务合作','加入我们','整治举报','安全中心','旅游快讯','星陀公益螺','About Us','Trip.com Group']
+    let navlist = document.querySelector('.navlist')
+    for(let i=0;i<userArr.length;i++){
+        let li = document.createElement('li')
+      li.innerHTML = `${userArr[i]}<span class="underline"></span>`
+        navlist.appendChild(li)
+    }
+
+
+
+    let getLi = document.querySelectorAll(".navlist li")
+    for(let i=0;i<getLi.length;i++){
+      getLi[0].querySelector('.underline').style.display = "block"
+      getLi[i].addEventListener("click",function(){
+        // 修正2：使用正确的DOM操作方法
+        document.querySelectorAll('.underline').forEach(span => {
+          span.style.display = "none"
+        })
+        this.querySelector('.underline').style.display = "block"
+      })
+    }
+
+
+    document.querySelectorAll('#zui li').forEach(li=>{
+      const a = li.querySelector('a');          // 第一个 <a>
+      if (!a) return;
+      const txt = a.textContent;
+      if (txt.length < 2) return;               // 只有一位就不处理
+      const small = document.createElement('small');
+      small.style.fontSize = '18px';            // 想多大就改这里
+      small.textContent = txt.slice(-1);        // 取出最后一个字符
+      a.textContent = txt.slice(0, -1);         // 剩下的放回原节点
+      a.appendChild(small);                     // 再把小字号字符塞回去
+    });
+  </script>
+</body>
+</html>
